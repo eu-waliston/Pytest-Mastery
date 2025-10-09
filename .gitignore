@@ -1,0 +1,28 @@
+# Byte-code files
+*.pyc
+__pycache__/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Pytest cache directory
+.pytest_cache/
+
+# IDE-specific files (examples for common IDEs)
+.idea/  # PyCharm
+.vscode/ # VS Code
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Logs and temporary files
+*.log
+tmp/

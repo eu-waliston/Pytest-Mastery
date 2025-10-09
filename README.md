@@ -4,35 +4,36 @@ Um tutorial abrangente e prático para dominar o Pytest, desde conceitos fundame
 
 ## 📚 Índice
 
-- Visão Geral
+1. Introdução ao Pytest
 
-- Características
+2. Configuração e Instalação
 
-- Quick Start
+3. Conceitos Fundamentais
 
-- Estrutura do Projeto
+4. Estrutura de Testes
 
-- Tópicos Abordados
+5. Asserções
 
-- Exemplos de Código
+6. Fixtures
 
-- Plugins Recomendados
+7. Parametrização
 
-- Boas Práticas
+8. Markers
 
-- CI/CD Integration
+9. Mocking
 
-- Contribuindo
+10. Testes com Banco de Dados
 
-- FAQ
+11. Configurações Avançadas
 
-- Recursos Adicionais
+12. Boas Práticas
 
 ## 🚀 Visão Geral
 
 Este projeto é um guia completo para desenvolvedores Python que desejam dominar o framework Pytest. Através de exemplos práticos e explicações detalhadas, você aprenderá desde a escrita de testes simples até a implementação de estratégias avançadas de testing em projetos reais.
 
 ## ✨ Características
+
 - ✅ Cobertura Completa: Do básico ao avançado
 
 - ✅ Exemplos Práticos: Código real e testável
@@ -55,7 +56,7 @@ Este projeto é um guia completo para desenvolvedores Python que desejam dominar
 
 ## Instalação
 
-```bash 
+```bash
 
 # Clone o repositório
 git clone https://github.com/seu-usuario/pytest-mastery.git
